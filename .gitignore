@@ -1,0 +1,18 @@
+﻿.obsidian/
+00_检索索引/
+01_原文库/
+00_版本库/snapshots/
+00_版本库/redirects/
+00_版本库/*.py
+
+# Local/system noise
+%SystemDrive%/
+Thumbs.db
+Desktop.ini
+
+# Heavy or generated assets outside the curated notes
+*.pdf
+*.zip
+*.7z
+*.rar
+*.log
